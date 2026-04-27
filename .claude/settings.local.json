@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git add *)",
+      "Bash(git commit *)",
+      "Bash(python3)",
+      "Bash(python3 -m json.tool)",
+      "Bash(git init *)",
+      "Bash(python3 -c \"import yfinance; print\\(yfinance.__version__\\)\")",
+      "Bash(python3 -c ' *)"
+    ]
+  }
+}
